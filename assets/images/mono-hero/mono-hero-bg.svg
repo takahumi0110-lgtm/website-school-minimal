@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <!-- Abstract wireframe art: soccer ball orbit lines + field lines -->
+
+  <!-- Field center circle -->
+  <circle cx="720" cy="450" r="180" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="720" cy="450" r="300" fill="none" stroke="#111111" stroke-width="0.3" opacity="0.2"/>
+  <circle cx="720" cy="450" r="420" fill="none" stroke="#111111" stroke-width="0.2" opacity="0.15"/>
+
+  <!-- Center spot -->
+  <circle cx="720" cy="450" r="3" fill="#111111" opacity="0.4"/>
+
+  <!-- Halfway line vertical -->
+  <line x1="720" y1="0" x2="720" y2="900" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Pitch boundary -->
+  <rect x="100" y="80" width="1240" height="740" fill="none" stroke="#111111" stroke-width="0.8" opacity="0.25"/>
+
+  <!-- Penalty areas -->
+  <rect x="100" y="240" width="220" height="420" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+  <rect x="1120" y="240" width="220" height="420" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Goal areas -->
+  <rect x="100" y="350" width="80" height="200" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.15"/>
+  <rect x="1260" y="350" width="80" height="200" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Ball orbit trajectory lines (diagonal arcs) -->
+  <path d="M 200 800 Q 720 100 1240 750" fill="none" stroke="#111111" stroke-width="0.6" opacity="0.35" stroke-dasharray="8,12"/>
+  <path d="M 50 400 Q 600 -50 1400 350" fill="none" stroke="#111111" stroke-width="0.4" opacity="0.25" stroke-dasharray="4,16"/>
+  <path d="M 300 900 Q 900 300 1440 600" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.3" stroke-dasharray="6,14"/>
+
+  <!-- Soccer ball wireframe (center, small) -->
+  <!-- Hexagon pattern suggestion via lines -->
+  <g transform="translate(720,450)" opacity="0.12">
+    <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="none" stroke="#111111" stroke-width="1"/>
+    <polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="none" stroke="#111111" stroke-width="1"/>
+    <line x1="0" y1="-60" x2="0" y2="-30" stroke="#111111" stroke-width="0.7"/>
+    <line x1="52" y1="-30" x2="26" y2="-15" stroke="#111111" stroke-width="0.7"/>
+    <line x1="52" y1="30" x2="26" y2="15" stroke="#111111" stroke-width="0.7"/>
+    <line x1="0" y1="60" x2="0" y2="30" stroke="#111111" stroke-width="0.7"/>
+    <line x1="-52" y1="30" x2="-26" y2="15" stroke="#111111" stroke-width="0.7"/>
+    <line x1="-52" y1="-30" x2="-26" y2="-15" stroke="#111111" stroke-width="0.7"/>
+  </g>
+
+  <!-- Grid overlay (subtle) -->
+  <!-- Vertical thin lines -->
+  <line x1="360" y1="0" x2="360" y2="900" stroke="#111111" stroke-width="0.2" opacity="0.1"/>
+  <line x1="1080" y1="0" x2="1080" y2="900" stroke="#111111" stroke-width="0.2" opacity="0.1"/>
+  <!-- Horizontal thin lines -->
+  <line x1="0" y1="300" x2="1440" y2="300" stroke="#111111" stroke-width="0.2" opacity="0.1"/>
+  <line x1="0" y1="600" x2="1440" y2="600" stroke="#111111" stroke-width="0.2" opacity="0.1"/>
+
+  <!-- Corner arcs -->
+  <path d="M 100 80 Q 130 80 130 110" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+  <path d="M 1340 80 Q 1310 80 1310 110" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+  <path d="M 100 820 Q 130 820 130 790" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+  <path d="M 1340 820 Q 1310 820 1310 790" fill="none" stroke="#111111" stroke-width="0.5" opacity="0.2"/>
+</svg>

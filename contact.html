@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SC MINIMAL サッカースクールへのお問い合わせ・入会申し込みはこちら。体験練習会も随時受付中。">
+  <title>Contact — SC MINIMAL サッカースクール</title>
+  <link rel="stylesheet" href="assets/css/mono-style.css">
+</head>
+<body>
+  <!-- ナビゲーション -->
+  <nav class="site-nav" role="navigation" aria-label="メインナビゲーション">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="トップへ">
+        <img src="assets/images/mono-ui/logo-mono.svg" alt="SC MINIMAL ロゴ" width="140" height="38">
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Index</a>
+        <a href="programs.html">Programs</a>
+        <a href="philosophy.html">Philosophy</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <a class="nav-cta" href="contact.html">Enroll Now →</a>
+      <button class="nav-toggle" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+
+    <!-- ─── CONTACT LAYOUT ─── -->
+    <div class="contact-layout">
+
+      <!-- 左: 情報パネル -->
+      <aside class="contact-info" aria-label="連絡先情報">
+
+        <div>
+          <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.3em;text-transform:uppercase;color:var(--color-gray-mid);margin-bottom:2rem;">04 — Contact</p>
+          <h1 class="contact-info-intro reveal">
+            一緒に始めましょう。<br>
+            <span style="font-style:italic;font-size:0.7em;color:var(--color-gray-mid);">Let's start together.</span>
+          </h1>
+          <p style="font-size:0.85rem;line-height:1.85;color:var(--color-gray-mid);margin-top:1.5rem;">
+            ご質問・体験会のお申し込み・入会のご相談は、
+            右のフォームまたは以下の方法でいつでもお気軽にご連絡ください。
+            通常2営業日以内にご返信いたします。
+          </p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Email</p>
+          <p class="contact-info-value">
+            <a href="mailto:info@sc-minimal.jp">info@sc-minimal.jp</a>
+          </p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Phone</p>
+          <p class="contact-info-value">
+            <a href="tel:0601234567">06-0123-4567</a>
+          </p>
+          <p style="font-size:0.75rem;color:var(--color-gray-mid);margin-top:0.3rem;">平日 10:00〜18:00</p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Address</p>
+          <p class="contact-info-value" style="font-family:var(--font-sans);font-size:0.95rem;">
+            〒535-0022<br>
+            大阪市旭区○○町1-2-3<br>
+            Field House 2F
+          </p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <p class="contact-info-label">Open Hours</p>
+          <p style="font-size:0.85rem;line-height:1.9;color:var(--color-text);">
+            月〜金：16:00〜21:00<br>
+            土日祝：9:00〜17:00<br>
+            <span style="color:var(--color-gray-mid);font-size:0.78rem;">※事務所は平日10:00〜18:00</span>
+          </p>
+        </div>
+
+        <!-- 地図プレースホルダー (モノクロBOX) -->
+        <div style="border:var(--border-standard);padding:2rem;display:flex;align-items:center;justify-content:center;flex:1;min-height:160px;background:var(--color-border-light);">
+          <div style="text-align:center;">
+            <p style="font-size:0.6rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-gray-mid);margin-bottom:0.5rem;">Map</p>
+            <p style="font-size:0.8rem;color:var(--color-gray-mid);">大阪市旭区○○町1-2-3</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+               style="display:inline-block;margin-top:1rem;font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;border-bottom:1px solid var(--color-text);">
+              Google Maps →
+            </a>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- 右: フォーム -->
+      <div class="contact-form-wrap">
+        <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.3em;text-transform:uppercase;color:var(--color-gray-mid);margin-bottom:3rem;">Form — お問い合わせ</p>
+
+        <form class="contact-form" id="contact-form" novalidate aria-label="お問い合わせフォーム">
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+            <div class="form-field">
+              <label for="field-last">姓 Last Name</label>
+              <input type="text" id="field-last" name="last_name" placeholder="山田" required autocomplete="family-name">
+            </div>
+            <div class="form-field">
+              <label for="field-first">名 First Name</label>
+              <input type="text" id="field-first" name="first_name" placeholder="誠一" required autocomplete="given-name">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="field-email">メールアドレス Email</label>
+            <input type="email" id="field-email" name="email" placeholder="info@example.com" required autocomplete="email">
+          </div>
+
+          <div class="form-field">
+            <label for="field-phone">電話番号 Phone <span style="font-size:0.55rem;opacity:0.6;">(任意)</span></label>
+            <input type="tel" id="field-phone" name="phone" placeholder="06-0000-0000" autocomplete="tel">
+          </div>
+
+          <div class="form-field">
+            <label for="field-class">ご希望クラス Class</label>
+            <select id="field-class" name="class" required>
+              <option value="" disabled selected>— 選択してください</option>
+              <option value="u8">U-8 キッズクラス</option>
+              <option value="u10">U-10 ビギナークラス</option>
+              <option value="u12">U-12 スタンダードクラス</option>
+              <option value="u15">U-15 ジュニアユースクラス</option>
+              <option value="u18">U-18 ユースクラス</option>
+              <option value="elite">Elite 選抜クラス</option>
+              <option value="trial">まず体験会に参加したい</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="field-message">メッセージ Message <span style="font-size:0.55rem;opacity:0.6;">(任意)</span></label>
+            <textarea id="field-message" name="message" placeholder="ご質問・ご要望などをご自由にお書きください。" style="height:120px;"></textarea>
+          </div>
+
+          <button type="submit" class="form-submit" id="btn-submit">
+            SEND MESSAGE
+          </button>
+
+          <p style="font-size:0.68rem;color:var(--color-gray-mid);line-height:1.7;margin-top:-1rem;">
+            送信いただいた個人情報は、お問い合わせへの返答のみに使用します。
+            通常2営業日以内にご返信いたします。
+          </p>
+
+        </form>
+      </div>
+
+    </div>
+
+    <!-- ─── MARQUEE ─── -->
+    <div class="marquee-rail" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">CONTACT US</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-item">FREE TRIAL AVAILABLE</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-item">JOIN THE SCHOOL</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-item">体験会受付中</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-item">OSAKA 2026</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-item">ENROLL NOW</span>
+        <span class="marquee-dot"></span>
+      </div>
+    </div>
+
+    <!-- ─── FAQ ─── -->
+    <section style="border-bottom:var(--border-standard);" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="section-index">FAQ</span>
+        <h2 class="t-headline" id="faq-heading">よくある質問</h2>
+      </div>
+
+      <div id="faq-list">
+
+        <div class="faq-item" style="border-bottom:var(--border-light);padding:2rem 4rem;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;transition:background 0.12s,color 0.12s;" onclick="this.classList.toggle('faq-open')">
+          <div>
+            <p style="font-family:var(--font-serif);font-size:1.05rem;font-weight:700;margin-bottom:0.5rem;">サッカー経験がなくても入会できますか？</p>
+            <p class="faq-answer" style="font-size:0.85rem;line-height:1.75;color:var(--color-gray-mid);display:none;padding-top:0.75rem;">
+              はい、まったく問題ありません。U-8・U-10のキッズ・ビギナークラスは経験ゼロの方を主な対象にしています。まず体験会に参加してみてください。
+            </p>
+          </div>
+          <span style="font-size:1.4rem;font-weight:300;transition:transform 0.15s;" class="faq-icon">+</span>
+        </div>
+
+        <div class="faq-item" style="border-bottom:var(--border-light);padding:2rem 4rem;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;transition:background 0.12s,color 0.12s;" onclick="this.classList.toggle('faq-open')">
+          <div>
+            <p style="font-family:var(--font-serif);font-size:1.05rem;font-weight:700;margin-bottom:0.5rem;">体験会はいつでも参加できますか？</p>
+            <p class="faq-answer" style="font-size:0.85rem;line-height:1.75;color:var(--color-gray-mid);display:none;padding-top:0.75rem;">
+              月に2〜3回開催しています。このページのフォームか、お電話でご希望日時をお知らせください。日程はご相談の上決定します。
+            </p>
+          </div>
+          <span style="font-size:1.4rem;font-weight:300;transition:transform 0.15s;" class="faq-icon">+</span>
+        </div>
+
+        <div class="faq-item" style="border-bottom:var(--border-light);padding:2rem 4rem;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;transition:background 0.12s,color 0.12s;" onclick="this.classList.toggle('faq-open')">
+          <div>
+            <p style="font-family:var(--font-serif);font-size:1.05rem;font-weight:700;margin-bottom:0.5rem;">途中で退会はできますか？</p>
+            <p class="faq-answer" style="font-size:0.85rem;line-height:1.75;color:var(--color-gray-mid);display:none;padding-top:0.75rem;">
+              はい、1ヶ月前までにお知らせいただければいつでも退会できます。年会費の返金はございません。
+            </p>
+          </div>
+          <span style="font-size:1.4rem;font-weight:300;transition:transform 0.15s;" class="faq-icon">+</span>
+        </div>
+
+        <div class="faq-item" style="padding:2rem 4rem;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;transition:background 0.12s,color 0.12s;" onclick="this.classList.toggle('faq-open')">
+          <div>
+            <p style="font-family:var(--font-serif);font-size:1.05rem;font-weight:700;margin-bottom:0.5rem;">女子も入会できますか？</p>
+            <p class="faq-answer" style="font-size:0.85rem;line-height:1.75;color:var(--color-gray-mid);display:none;padding-top:0.75rem;">
+              はい、全クラス男女問わず入会可能です。現在も多くの女子選手が在籍し、活躍しています。
+            </p>
+          </div>
+          <span style="font-size:1.4rem;font-weight:300;transition:transform 0.15s;" class="faq-icon">+</span>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <img class="footer-logo" src="assets/images/mono-ui/logo-mono.svg" alt="SC MINIMAL">
+        <p class="footer-tagline">"本質を追求するフットボールスクール。"</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-label">Navigation</p>
+        <nav class="footer-nav">
+          <a href="index.html">Index</a>
+          <a href="programs.html">Programs</a>
+          <a href="philosophy.html">Philosophy</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-label">Programs</p>
+        <nav class="footer-nav">
+          <a href="programs.html">U-8 / U-10 / U-12</a>
+          <a href="programs.html">U-15 / U-18</a>
+          <a href="programs.html">Elite Class</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-label">Contact</p>
+        <nav class="footer-nav">
+          <a href="mailto:info@sc-minimal.jp">info@sc-minimal.jp</a>
+          <a href="tel:0601234567">06-0123-4567</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 SC MINIMAL SOCCER SCHOOL. ALL RIGHTS RESERVED.</p>
+      <p class="footer-copyright">OSAKA, JAPAN</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/mono-script.js" defer></script>
+  <script>
+    // FAQ アコーディオン
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const answer = item.querySelector('.faq-answer');
+        const icon   = item.querySelector('.faq-icon');
+        const isOpen = item.classList.contains('faq-open');
+
+        if (isOpen) {
+          answer.style.display = 'block';
+          icon.textContent = '×';
+          item.style.background = 'var(--color-text)';
+          item.style.color = 'var(--color-bg)';
+          answer.style.color = 'rgba(250,250,250,0.65)';
+        } else {
+          answer.style.display = 'none';
+          icon.textContent = '+';
+          item.style.background = '';
+          item.style.color = '';
+          answer.style.color = '';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
